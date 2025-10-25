@@ -34,7 +34,7 @@ A real-time computer vision application that uses MediaPipe and OpenCV to detect
 
 1. **Clone the repository:**
    ```bash
-   git clone 
+   git clone https://github.com/gurkirat309/Jasoos-Bandar.git
    cd Jasoos-Bandar
    ```
 
@@ -124,4 +124,5 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 - **OpenCV** for computer vision tools
 - **Python community** for amazing libraries and support
 
-**Made with ❤️ and 🐒 by VikramAditya33**
+**Made with ❤️ and 🐒 by Jagiii**
+Thanks alot VikramAditya33
