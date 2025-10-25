@@ -124,5 +124,6 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 - **OpenCV** for computer vision tools
 - **Python community** for amazing libraries and support
 
-**Made with ❤️ and 🐒 by Jagiii**
+**Made with ❤️ and 🐒 by Jaggii**
+
 Thanks alot VikramAditya33
