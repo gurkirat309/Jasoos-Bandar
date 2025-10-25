@@ -34,7 +34,7 @@ A real-time computer vision application that uses MediaPipe and OpenCV to detect
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/VikramAditya33/Jasoos-Bandar.git
+   git clone 
    cd Jasoos-Bandar
    ```
 
